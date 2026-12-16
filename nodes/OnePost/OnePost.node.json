@@ -1,0 +1,20 @@
+{
+  "node": "n8n-nodes-onepost.onePost",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Marketing & Content"
+  ],
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/onepost-kr/n8n-nodes-onepost#credentials"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/onepost-kr/n8n-nodes-onepost#readme"
+      }
+    ]
+  }
+}
